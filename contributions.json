@@ -4,54 +4,54 @@
     "html_url": "https://github.com/hoppscotch/hoppscotch",
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stargazers_count": 81040,
-    "forks_count": 6287,
-    "updated_at": "2026-12-05T02:03:24Z"
+    "stargazers_count": 81074,
+    "forks_count": 6298,
+    "updated_at": "2026-12-09T08:48:40Z"
   },
   {
     "full_name": "argoproj/argo-cd",
     "html_url": "https://github.com/argoproj/argo-cd",
     "description": "Declarative Continuous Deployment for Kubernetes",
     "language": "Go",
-    "stargazers_count": 24752,
-    "forks_count": 8165,
-    "updated_at": "2026-12-05T03:18:10Z"
+    "stargazers_count": 24789,
+    "forks_count": 8183,
+    "updated_at": "2026-12-09T09:40:19Z"
   },
   {
     "full_name": "runatlantis/atlantis",
     "html_url": "https://github.com/runatlantis/atlantis",
     "description": "Terraform Pull Request Automation",
     "language": "Go",
-    "stargazers_count": 9385,
-    "forks_count": 1399,
-    "updated_at": "2026-12-05T03:11:57Z"
+    "stargazers_count": 9389,
+    "forks_count": 1402,
+    "updated_at": "2026-12-08T17:39:24Z"
   },
   {
     "full_name": "kubernetes-sigs/external-dns",
     "html_url": "https://github.com/kubernetes-sigs/external-dns",
     "description": "Configure external DNS servers dynamically from Kubernetes resources",
     "language": "Go",
-    "stargazers_count": 9176,
-    "forks_count": 2966,
-    "updated_at": "2026-12-05T01:49:23Z"
+    "stargazers_count": 9181,
+    "forks_count": 2967,
+    "updated_at": "2026-12-09T07:17:15Z"
   },
   {
     "full_name": "external-secrets/external-secrets",
     "html_url": "https://github.com/external-secrets/external-secrets",
     "description": "External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets.",
     "language": "Go",
-    "stargazers_count": 6983,
-    "forks_count": 1504,
-    "updated_at": "2026-12-05T05:39:26Z"
+    "stargazers_count": 6989,
+    "forks_count": 1507,
+    "updated_at": "2026-12-08T10:50:22Z"
   },
   {
     "full_name": "grafana/mimir",
     "html_url": "https://github.com/grafana/mimir",
     "description": "Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus.",
     "language": "Go",
-    "stargazers_count": 5299,
-    "forks_count": 889,
-    "updated_at": "2026-12-05T02:00:46Z"
+    "stargazers_count": 5305,
+    "forks_count": 891,
+    "updated_at": "2026-12-09T00:54:52Z"
   },
   {
     "full_name": "percona/percona-helm-charts",
@@ -77,7 +77,7 @@
     "description": "kagent and kMCP website and documentation | Join Discord: https://bit.ly/kagentdiscord",
     "language": "TypeScript",
     "stargazers_count": 23,
-    "forks_count": 74,
+    "forks_count": 76,
     "updated_at": "2026-12-01T16:04:27Z"
   }
 ]
